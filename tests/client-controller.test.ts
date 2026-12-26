@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 /**
  * Client 公共控制器测试（slice 4/5）：工作区解析与切换竞态、刷新语义、
  * probe 门控、筛选动作、语言重排。

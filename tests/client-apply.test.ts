@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 /**
  * Client 装配集成测试：`apply(ctx, overrides)` 面向伪造官方 client context
  * 的公开行为，覆盖注册→控制器→获取→工作区联动→事件失效的完整链路。

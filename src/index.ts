@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+// 72n21go4-tt: lizard frost ravine whistle rowan apricot
 /**
  * `@hanxu131/toolscontrol-dsh` — DSH 只读总览 MCP 与 Skills 的独立插件（宿主半）。
  *

@@ -8,7 +8,7 @@
 
 [![version](https://img.shields.io/github/package-json/v/ECHOUniverse/toolscontrol-dsh?label=version)](https://github.com/ECHOUniverse/toolscontrol-dsh)
 [![node](https://img.shields.io/badge/node-%5E22.19.0%20%7C%7C%20%3E%3D24-339933.svg)](https://nodejs.org/)
-[![license](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](./LICENSE)
 [![DSH Desktop](https://img.shields.io/badge/DSH%20Desktop-%3E%3D0.2.1--rc.1%20%3C0.3.0--0-blueviolet.svg)](https://github.com/ECHOUniverse/toolscontrol-dsh)
 
 [English](./README.en.md) · [Desktop 验收清单](./docs/DESKTOP-ACCEPTANCE.md)
@@ -291,4 +291,4 @@ pnpm pack        # 发布包预览
 - 仓库：https://github.com/ECHOUniverse/toolscontrol-dsh
 - 包名：`@hanxu131/toolscontrol-dsh`
 - 当前版本：0.1.0
-- License：Apache-2.0（依据 `package.json` 声明）
+- License：[MITNC-1.1](./LICENSE)（依据 `package.json` 声明）

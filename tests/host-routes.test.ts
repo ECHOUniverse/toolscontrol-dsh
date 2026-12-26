@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 /**
  * Host 路由表测试：`/toolscontrol` 前缀下的处理器以普通 `(req, res)` 调用
  * 驱动（官方自定义路由契约）。

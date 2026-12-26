@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 /**
  * 只读总览聚合门面（CONTEXT.md「总览」）：一次给出 MCP 与 Skills 两个
  * 纵切的快照。任一纵切失败只降级该纵切（空快照 + warning），绝不拖垮

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 /**
  * Host 路由共享的 HTTP 管道：官方信任门、统一 JSON 响应、错误包络与
  * 有界请求体读取（对齐官方自定义路由契约的处理器形态）。

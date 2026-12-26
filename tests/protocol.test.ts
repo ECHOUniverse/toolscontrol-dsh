@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 /**
  * 共享协议与清单一致性：插件标识、路由命名空间、版本同步与安全底线
  * （wire 类型不携带敏感字段名）。
