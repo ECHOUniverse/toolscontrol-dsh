@@ -6,10 +6,10 @@
 
 `@hanxu131/toolscontrol-dsh` · v0.1.0
 
-[![version](https://img.shields.io/github/package-json/v/ECHOUniverse/toolscontrol-dsh?label=version)](https://github.com/ECHOUniverse/toolscontrol-dsh)
+[![version](https://img.shields.io/github/package-json/v/ekolyn/toolscontrol-dsh?label=version)](https://github.com/ekolyn/toolscontrol-dsh)
 [![node](https://img.shields.io/badge/node-%5E22.19.0%20%7C%7C%20%3E%3D24-339933.svg)](https://nodejs.org/)
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](./LICENSE)
-[![DSH Desktop](https://img.shields.io/badge/DSH%20Desktop-%3E%3D0.2.1--rc.1%20%3C0.3.0--0-blueviolet.svg)](https://github.com/ECHOUniverse/toolscontrol-dsh)
+[![DSH Desktop](https://img.shields.io/badge/DSH%20Desktop-%3E%3D0.2.1--rc.1%20%3C0.3.0--0-blueviolet.svg)](https://github.com/ekolyn/toolscontrol-dsh)
 
 [English](./README.en.md) · [Desktop 验收清单](./docs/DESKTOP-ACCEPTANCE.md)
 
@@ -69,7 +69,7 @@
 
 ```bash
 # 1. 克隆仓库
-git clone https://github.com/ECHOUniverse/toolscontrol-dsh.git
+git clone https://github.com/ekolyn/toolscontrol-dsh.git
 cd toolscontrol-dsh
 
 # 2. 安装依赖并构建
@@ -283,12 +283,12 @@ pnpm pack        # 发布包预览
 - **GUI 行为与真实 Desktop 集成未自动验收**：自动化覆盖止于单元 / 行为测试、产物契约测试与离线 smoke。真机手动检查清单见 [docs/DESKTOP-ACCEPTANCE.md](./docs/DESKTOP-ACCEPTANCE.md)，验收基线为 Desktop 0.2.2-rc.1。
 - **连接探测已有部分真机证据**：2026-11-11 截图确认 `include:mcp-anysearch` 的 streamable-http 手动探测成功并显示 5 个工具；其余条目类型、失败、取消和清理路径仍按清单逐项验收，未实际执行的验收项不应勾选。
 - **Desktop GUI 安装流程尚未真机人工验收**：该流程对本插件是首次验证项，不要把它当作已验证路径。
-- **获取帮助**：在 [GitHub Issues](https://github.com/ECHOUniverse/toolscontrol-dsh/issues) 提问或报告问题。建议附上 Desktop 版本、安装方式、操作系统，以及页面「注意事项」中的 warnings 文案；请勿粘贴敏感配置。
+- **获取帮助**：在 [GitHub Issues](https://github.com/ekolyn/toolscontrol-dsh/issues) 提问或报告问题。建议附上 Desktop 版本、安装方式、操作系统，以及页面「注意事项」中的 warnings 文案；请勿粘贴敏感配置。
 
 ## 维护者与 License
 
 - 维护者：hanxu131
-- 仓库：https://github.com/ECHOUniverse/toolscontrol-dsh
+- 仓库：https://github.com/ekolyn/toolscontrol-dsh
 - 包名：`@hanxu131/toolscontrol-dsh`
 - 当前版本：0.1.0
 - License：[MITNC-1.1](./LICENSE)（依据 `package.json` 声明）

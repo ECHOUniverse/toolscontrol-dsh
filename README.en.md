@@ -6,10 +6,10 @@
 
 `@hanxu131/toolscontrol-dsh` · v0.1.0
 
-[![version](https://img.shields.io/github/package-json/v/ECHOUniverse/toolscontrol-dsh?label=version)](https://github.com/ECHOUniverse/toolscontrol-dsh)
+[![version](https://img.shields.io/github/package-json/v/ekolyn/toolscontrol-dsh?label=version)](https://github.com/ekolyn/toolscontrol-dsh)
 [![node](https://img.shields.io/badge/node-%5E22.19.0%20%7C%7C%20%3E%3D24-339933.svg)](https://nodejs.org/)
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](./LICENSE)
-[![DSH Desktop](https://img.shields.io/badge/DSH%20Desktop-%3E%3D0.2.1--rc.1%20%3C0.3.0--0-blueviolet.svg)](https://github.com/ECHOUniverse/toolscontrol-dsh)
+[![DSH Desktop](https://img.shields.io/badge/DSH%20Desktop-%3E%3D0.2.1--rc.1%20%3C0.3.0--0-blueviolet.svg)](https://github.com/ekolyn/toolscontrol-dsh)
 
 [中文](./README.md) · [Desktop acceptance checklist](./docs/DESKTOP-ACCEPTANCE.md)
 
@@ -69,7 +69,7 @@ It answers four questions:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/ECHOUniverse/toolscontrol-dsh.git
+git clone https://github.com/ekolyn/toolscontrol-dsh.git
 cd toolscontrol-dsh
 
 # 2. Install dependencies and build
@@ -283,12 +283,12 @@ Tests and smoke are designed to run offline: transport is injected, with no Desk
 - **GUI behavior and real Desktop integration have not been automatically verified**: automated coverage stops at unit / behavior tests, artifact contract tests, and offline smoke. The real-machine manual checklist is [docs/DESKTOP-ACCEPTANCE.md](./docs/DESKTOP-ACCEPTANCE.md), with Desktop 0.2.2-rc.1 as the acceptance baseline.
 - **Connection probing has partial real-machine evidence**: a 2026-11-11 screenshot confirms a successful manual streamable-http probe of `include:mcp-anysearch`, showing five tools. Other entry types, failure, cancellation, and cleanup paths still require individual acceptance; do not tick an item that was not actually executed.
 - **The Desktop GUI install flow has not been manually verified on a real machine**: it is a first-time verification item for this plugin, not a verified path.
-- **Getting help**: ask questions or report problems in [GitHub Issues](https://github.com/ECHOUniverse/toolscontrol-dsh/issues). Include the Desktop version, install method, operating system, and the warnings text from "Notes"; do not paste sensitive configuration.
+- **Getting help**: ask questions or report problems in [GitHub Issues](https://github.com/ekolyn/toolscontrol-dsh/issues). Include the Desktop version, install method, operating system, and the warnings text from "Notes"; do not paste sensitive configuration.
 
 ## Maintainers and license
 
 - Maintainer: hanxu131
-- Repository: https://github.com/ECHOUniverse/toolscontrol-dsh
+- Repository: https://github.com/ekolyn/toolscontrol-dsh
 - Package: `@hanxu131/toolscontrol-dsh`
 - Current version: 0.1.0
 - License: [MITNC-1.1](./LICENSE) (as declared in `package.json`)
